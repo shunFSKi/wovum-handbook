@@ -35,7 +35,7 @@
 ## Pricing &amp; Why We Maintain a Cross-Platform Account System
 
 - **Free Forever (No Account Required)**: Unlimited local reading across all 9 formats, 3D Spine Wall, Wi-Fi transfer, App Lock, read-only cloud restore, and **1 free NAS/cloud connection**.
-- **PRO Membership**: **$0.99/mo · $2.99/qtr · $6.99/yr · $7.99 one-time lifetime** (CN: ¥8/mo · ¥18/qtr · ¥48/yr · ¥59 lifetime) — unlocks unlimited cloud connections, `.wowo-sync` auto sync, full AI colorizer/upscaler tiers, and an ad-free experience.
+- **PRO Membership**: Flexible **monthly / quarterly / annual subscriptions** plus a **one-time lifetime unlock** (see App Store, Google Play, or in-app for current regional pricing; eligible channels also offer a free trial pass) — unlocks unlimited cloud connections, `.wowo-sync` auto sync, full AI colorizer/upscaler tiers, and an ad-free experience.
 - **One Account Across iOS &amp; Android**: We intentionally built and fund our own lightweight account server every year for one purpose: so dual-platform readers pay once and unlock PRO across both iOS and Android (up to 3 active devices, self-managed in-app). Your account never stores or touches your comics, library list, or NAS credentials. Lapsed subscriptions downgrade gently without ever deleting your data.
 
 ## Self-Hosted Server &amp; Cloud Matrix
